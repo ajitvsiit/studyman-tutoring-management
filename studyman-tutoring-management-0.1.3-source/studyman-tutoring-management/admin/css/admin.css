@@ -1,0 +1,33 @@
+/* StudyMan Tutoring Management: admin styles. Namespaced with .smtm- to avoid conflicts. */
+.smtm-wrap .smtm-lead { max-width: 780px; color: #50575e; font-size: 14px; }
+.smtm-muted { color: #787c82; }
+.smtm-warn { color: #8a4b00; background: #fff4e5; border-left: 4px solid #dba617; padding: 6px 10px; }
+.smtm-ok { color: #0a5d26; background: #edfaef; border-left: 4px solid #00a32a; padding: 6px 10px; }
+.smtm-badge { display: inline-block; padding: 2px 8px; border-radius: 10px; font-size: 12px; line-height: 1.6; background: #f0f0f1; color: #3c434a; }
+.smtm-badge.smtm-on { background: #edfaef; color: #0a5d26; }
+.smtm-badge.smtm-off { background: #fcf0f1; color: #8a2424; }
+.smtm-status-new { background: #e5f1fb; color: #0a4b78; }
+.smtm-status-reviewing, .smtm-status-sourcing { background: #fff4e5; color: #8a4b00; }
+.smtm-status-fulfilled { background: #edfaef; color: #0a5d26; }
+.smtm-status-closed { background: #f0f0f1; color: #50575e; }
+.smtm-cards { display: flex; flex-wrap: wrap; gap: 12px; margin: 16px 0; }
+.smtm-card { display: flex; flex-direction: column; min-width: 150px; padding: 14px 18px; background: #fff; border: 1px solid #dcdcde; border-radius: 6px; text-decoration: none; color: #1d2327; }
+.smtm-card:hover, .smtm-card:focus { border-color: #2271b1; }
+.smtm-card-n { font-size: 28px; font-weight: 600; line-height: 1.1; }
+.smtm-card-l { color: #50575e; }
+.smtm-table td, .smtm-table th { vertical-align: top; }
+.smtm-inline { display: inline; }
+.smtm-scroll { overflow-x: auto; max-width: 100%; }
+.smtm-matrix th, .smtm-matrix td { text-align: center; white-space: nowrap; }
+.smtm-matrix tbody th { text-align: left; }
+.smtm-group { border: 1px solid #c3c4c7; border-radius: 4px; padding: 8px 14px; margin: 0 0 12px; background: #fbfbfb; }
+.smtm-group legend { font-weight: 600; padding: 0 6px; }
+.smtm-group-cols { display: flex; flex-wrap: wrap; gap: 24px; }
+.smtm-col { min-width: 150px; }
+.smtm-check { display: block; margin: 2px 0; }
+.smtm-mini label { display: block; margin: 6px 0; }
+.smtm-mini textarea, .smtm-mini input[type="text"], .smtm-mini select { width: 100%; max-width: 280px; }
+@media (max-width: 782px) {
+	.smtm-group-cols { gap: 12px; }
+	.smtm-card { min-width: 120px; }
+}
